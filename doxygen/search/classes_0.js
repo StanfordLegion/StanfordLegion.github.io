@@ -23,6 +23,6 @@ var searchData=
   ['apuserevent_20',['ApUserEvent',['../class_legion_1_1_internal_1_1_ap_user_event.html',1,'Legion::Internal']]],
   ['argumentmap_21',['ArgumentMap',['../class_legion_1_1_argument_map.html',1,'Legion']]],
   ['attachlauncher_22',['AttachLauncher',['../struct_legion_1_1_attach_launcher.html',1,'Legion']]],
-  ['autolock_23',['autolock',['../class_legion_1_1_internal_1_1_auto_lock.html',1,'Legion::Internal::AutoLock'],['../class_legion_1_1_mapping_1_1_auto_lock.html',1,'Legion::Mapping::AutoLock']]],
+  ['autolock_23',['AutoLock',['../class_legion_1_1_internal_1_1_auto_lock.html',1,'Legion::Internal::AutoLock'],['../class_legion_1_1_mapping_1_1_auto_lock.html',1,'Legion::Mapping::AutoLock']]],
   ['autotrylock_24',['AutoTryLock',['../class_legion_1_1_internal_1_1_auto_try_lock.html',1,'Legion::Internal']]]
 ];

@@ -1,6 +1,6 @@
 var searchData=
 [
-  ['task_0',['task',['../class_legion_1_1_task.html',1,'Legion::Task'],['../class_legion_1_1_mapping_1_1_shim_mapper_1_1_task.html',1,'Legion::Mapping::ShimMapper::Task']]],
+  ['task_0',['Task',['../class_legion_1_1_mapping_1_1_shim_mapper_1_1_task.html',1,'Legion::Mapping::ShimMapper::Task'],['../class_legion_1_1_task.html',1,'Legion::Task']]],
   ['taskconfigoptions_1',['TaskConfigOptions',['../struct_legion_1_1_task_config_options.html',1,'Legion']]],
   ['taskgeneratorarguments_2',['TaskGeneratorArguments',['../struct_legion_1_1_mapping_1_1_task_generator_arguments.html',1,'Legion::Mapping']]],
   ['tasklauncher_3',['TaskLauncher',['../struct_legion_1_1_task_launcher.html',1,'Legion']]],

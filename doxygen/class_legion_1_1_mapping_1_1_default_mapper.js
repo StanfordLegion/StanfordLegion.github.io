@@ -1,9 +1,9 @@
 var class_legion_1_1_mapping_1_1_default_mapper =
 [
+    [ "VariantInfo", "struct_legion_1_1_mapping_1_1_default_mapper_1_1_variant_info.html", null ],
     [ "CachedTaskMapping", "struct_legion_1_1_mapping_1_1_default_mapper_1_1_cached_task_mapping.html", null ],
     [ "MapperMsgHdr", "struct_legion_1_1_mapping_1_1_default_mapper_1_1_mapper_msg_hdr.html", null ],
     [ "ProfilingSampleMsg", "struct_legion_1_1_mapping_1_1_default_mapper_1_1_profiling_sample_msg.html", null ],
-    [ "VariantInfo", "struct_legion_1_1_mapping_1_1_default_mapper_1_1_variant_info.html", null ],
     [ "get_mapper_name", "class_legion_1_1_mapping_1_1_default_mapper.html#a82c2d966a814b09b84b74f616b430b87", null ],
     [ "select_sharding_functor", "class_legion_1_1_mapping_1_1_default_mapper.html#aaf25744a65eed35491cf7b1b4b8f1a7c", null ],
     [ "select_sharding_functor", "class_legion_1_1_mapping_1_1_default_mapper.html#af5192f21ff975a5d248fa35249f6accf", null ],

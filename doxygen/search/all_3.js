@@ -57,7 +57,7 @@ var searchData=
   ['divreduction_3c_20uint64_5ft_20_3e_54',['DivReduction&lt; uint64_t &gt;',['../class_legion_1_1_div_reduction_3_01uint64__t_01_4.html',1,'Legion']]],
   ['divreduction_3c_20uint8_5ft_20_3e_55',['DivReduction&lt; uint8_t &gt;',['../class_legion_1_1_div_reduction_3_01uint8__t_01_4.html',1,'Legion']]],
   ['documentation_56',['Legion Runtime Documentation',['../index.html',1,'']]],
-  ['domain_57',['domain',['../class_legion_1_1_domain.html',1,'Legion::Domain'],['../struct_legion_1_1_mapping_1_1_mapper_1_1_task_slice.html#autotoc_md11',1,'Slice Domain']]],
+  ['domain_57',['Domain',['../class_legion_1_1_domain.html',1,'Legion::Domain'],['../struct_legion_1_1_mapping_1_1_mapper_1_1_task_slice.html#autotoc_md11',1,'Slice Domain']]],
   ['domainaffinetransform_58',['DomainAffineTransform',['../class_legion_1_1_domain_affine_transform.html',1,'Legion']]],
   ['domainpoint_59',['DomainPoint',['../class_legion_1_1_domain_point.html',1,'Legion']]],
   ['domainpointiterator_60',['DomainPointIterator',['../class_legion_1_1_domain_1_1_domain_point_iterator.html',1,'Legion::Domain']]],

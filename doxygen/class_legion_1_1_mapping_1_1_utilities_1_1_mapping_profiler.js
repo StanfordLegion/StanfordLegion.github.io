@@ -1,8 +1,8 @@
 var class_legion_1_1_mapping_1_1_utilities_1_1_mapping_profiler =
 [
     [ "Profile", "struct_legion_1_1_mapping_1_1_utilities_1_1_mapping_profiler_1_1_profile.html", null ],
-    [ "ProfilingOption", "struct_legion_1_1_mapping_1_1_utilities_1_1_mapping_profiler_1_1_profiling_option.html", null ],
     [ "VariantProfile", "struct_legion_1_1_mapping_1_1_utilities_1_1_mapping_profiler_1_1_variant_profile.html", null ],
+    [ "ProfilingOption", "struct_legion_1_1_mapping_1_1_utilities_1_1_mapping_profiler_1_1_profiling_option.html", null ],
     [ "best_processor_kind", "class_legion_1_1_mapping_1_1_utilities_1_1_mapping_profiler.html#a33779848d40b2ceadb8fcd281a219b0d", null ],
     [ "get_balanced_assignments", "class_legion_1_1_mapping_1_1_utilities_1_1_mapping_profiler.html#a49ac2441ca118ad8811699d8ba59d35a", null ],
     [ "profiling_complete", "class_legion_1_1_mapping_1_1_utilities_1_1_mapping_profiler.html#aea10bccfb833961938e23183b8a9a379", null ],

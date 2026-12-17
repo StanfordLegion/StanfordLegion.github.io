@@ -21,7 +21,7 @@ var c__bindings_8h =
     [ "legion_dynamic_collective_t", "structlegion__dynamic__collective__t.html", null ],
     [ "legion_task_options_t", "structlegion__task__options__t.html", null ],
     [ "legion_slice_task_input_t", "structlegion__slice__task__input__t.html", null ],
-    [ "ACCESSOR_ARRAY", "c__bindings_8h.html#ac456143edca3648144bea7899e03a38e", null ],
+    [ "ACCESSOR_ARRAY", "c__bindings_8h.html#ac7a6bdfafeb6f94d5cc55e68e31205fe", null ],
     [ "ACCESSOR_ARRAY", "c__bindings_8h.html#ac456143edca3648144bea7899e03a38e", null ],
     [ "BUFFER_CREATE", "c__bindings_8h.html#a754774139927e16ba872e760b19081cd", null ],
     [ "CREATE_BLOCKIFY", "c__bindings_8h.html#af32ffd6df81b28648c6ae74b901d54c1", null ],

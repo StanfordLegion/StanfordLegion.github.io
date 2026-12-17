@@ -13,6 +13,7 @@ var mapping_8h =
     [ "Legion::Mapping::PhysicalInstance", "class_legion_1_1_mapping_1_1_physical_instance.html", null ],
     [ "Legion::Mapping::CollectiveView", "class_legion_1_1_mapping_1_1_collective_view.html", null ],
     [ "Legion::Mapping::MapperEvent", "class_legion_1_1_mapping_1_1_mapper_event.html", null ],
+    [ "Legion::Mapping::ProfilingMeasurements::RuntimeOverhead", "struct_legion_1_1_mapping_1_1_profiling_measurements_1_1_runtime_overhead.html", null ],
     [ "Legion::Mapping::ProfilingRequest", "class_legion_1_1_mapping_1_1_profiling_request.html", null ],
     [ "Legion::Mapping::ProfilingResponse", "class_legion_1_1_mapping_1_1_profiling_response.html", null ],
     [ "Legion::Mapping::TaskGeneratorArguments", "struct_legion_1_1_mapping_1_1_task_generator_arguments.html", null ],

@@ -13,7 +13,7 @@ var searchData=
   ['mapinlineoutput_10',['MapInlineOutput',['../struct_legion_1_1_mapping_1_1_mapper_1_1_map_inline_output.html',1,'Legion::Mapping::Mapper']]],
   ['mapmustepochinput_11',['MapMustEpochInput',['../struct_legion_1_1_mapping_1_1_mapper_1_1_map_must_epoch_input.html',1,'Legion::Mapping::Mapper']]],
   ['mapmustepochoutput_12',['MapMustEpochOutput',['../struct_legion_1_1_mapping_1_1_mapper_1_1_map_must_epoch_output.html',1,'Legion::Mapping::Mapper']]],
-  ['mappable_13',['mappable',['../class_legion_1_1_mappable.html',1,'Legion::Mappable'],['../class_legion_1_1_mapping_1_1_shim_mapper_1_1_mappable.html',1,'Legion::Mapping::ShimMapper::Mappable']]],
+  ['mappable_13',['Mappable',['../class_legion_1_1_mappable.html',1,'Legion::Mappable'],['../class_legion_1_1_mapping_1_1_shim_mapper_1_1_mappable.html',1,'Legion::Mapping::ShimMapper::Mappable']]],
   ['mappartitioninput_14',['MapPartitionInput',['../struct_legion_1_1_mapping_1_1_mapper_1_1_map_partition_input.html',1,'Legion::Mapping::Mapper']]],
   ['mappartitionoutput_15',['MapPartitionOutput',['../struct_legion_1_1_mapping_1_1_mapper_1_1_map_partition_output.html',1,'Legion::Mapping::Mapper']]],
   ['mapper_16',['Mapper',['../class_legion_1_1_mapping_1_1_mapper.html',1,'Legion::Mapping']]],

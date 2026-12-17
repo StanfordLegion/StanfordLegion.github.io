@@ -10,7 +10,7 @@ var searchData=
   ['colorspacelinearizationt_7',['ColorSpaceLinearizationT',['../class_legion_1_1_internal_1_1_color_space_linearization_t.html',1,'Legion::Internal']]],
   ['concurrentcoloringfunctor_8',['ConcurrentColoringFunctor',['../class_legion_1_1_concurrent_coloring_functor.html',1,'Legion']]],
   ['contextconfigoutput_9',['ContextConfigOutput',['../struct_legion_1_1_mapping_1_1_mapper_1_1_context_config_output.html',1,'Legion::Mapping::Mapper']]],
-  ['copy_10',['copy',['../class_legion_1_1_copy.html',1,'Legion::Copy'],['../class_legion_1_1_mapping_1_1_shim_mapper_1_1_copy.html',1,'Legion::Mapping::ShimMapper::Copy']]],
+  ['copy_10',['Copy',['../class_legion_1_1_copy.html',1,'Legion::Copy'],['../class_legion_1_1_mapping_1_1_shim_mapper_1_1_copy.html',1,'Legion::Mapping::ShimMapper::Copy']]],
   ['copylauncher_11',['CopyLauncher',['../struct_legion_1_1_copy_launcher.html',1,'Legion']]],
   ['copymappinginfo_12',['CopyMappingInfo',['../struct_legion_1_1_mapping_1_1_replay_mapper_1_1_copy_mapping_info.html',1,'Legion::Mapping::ReplayMapper']]],
   ['copyprofilinginfo_13',['CopyProfilingInfo',['../struct_legion_1_1_mapping_1_1_mapper_1_1_copy_profiling_info.html',1,'Legion::Mapping::Mapper']]],

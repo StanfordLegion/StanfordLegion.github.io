@@ -3,7 +3,7 @@ var searchData=
   ['handle_20instance_20collection_0',['Handle Instance Collection',['../class_legion_1_1_mapping_1_1_null_mapper.html#autotoc_md95',1,'']]],
   ['handle_20message_1',['Handle Message',['../struct_legion_1_1_mapping_1_1_mapper_1_1_mapper_message.html#autotoc_md91',1,'']]],
   ['handle_20task_20result_2',['Handle Task Result',['../struct_legion_1_1_mapping_1_1_mapper_1_1_mapper_task_result.html#autotoc_md93',1,'']]],
-  ['handle_5finstance_5fcollection_3',['handle_instance_collection',['../class_legion_1_1_mapping_1_1_null_mapper.html#aa8beeb325452050d746519d7fd1ddc90',1,'Legion::Mapping::NullMapper::handle_instance_collection()'],['../class_legion_1_1_mapping_1_1_mapper.html#ac0d8d14c6e25c9afa5f9302ccf442998',1,'Legion::Mapping::Mapper::handle_instance_collection()']]],
+  ['handle_5finstance_5fcollection_3',['handle_instance_collection',['../class_legion_1_1_mapping_1_1_mapper.html#ac0d8d14c6e25c9afa5f9302ccf442998',1,'Legion::Mapping::Mapper::handle_instance_collection()'],['../class_legion_1_1_mapping_1_1_null_mapper.html#aa8beeb325452050d746519d7fd1ddc90',1,'Legion::Mapping::NullMapper::handle_instance_collection()']]],
   ['handle_5ftype_4',['handle_type',['../struct_legion_1_1_region_requirement.html#a0e8c14b4df54cd748fac18e732b353e6',1,'Legion::RegionRequirement']]],
   ['has_5fcontext_5',['has_context',['../class_legion_1_1_runtime.html#ac2bae127d301ae23323b0341b01ab94e',1,'Legion::Runtime']]],
   ['has_5findex_5fpartition_6',['has_index_partition',['../class_legion_1_1_runtime.html#a2db78ed39353a434fad6b403c52fb5a8',1,'Legion::Runtime']]],

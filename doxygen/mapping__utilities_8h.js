@@ -7,5 +7,5 @@ var mapping__utilities_8h =
     [ "Legion::Mapping::Utilities::MappingProfiler::Profile", "struct_legion_1_1_mapping_1_1_utilities_1_1_mapping_profiler_1_1_profile.html", null ],
     [ "Legion::Mapping::Utilities::MappingProfiler::VariantProfile", "struct_legion_1_1_mapping_1_1_utilities_1_1_mapping_profiler_1_1_variant_profile.html", null ],
     [ "Legion::Mapping::Utilities::MappingProfiler::ProfilingOption", "struct_legion_1_1_mapping_1_1_utilities_1_1_mapping_profiler_1_1_profiling_option.html", null ],
-    [ "to_string", "mapping__utilities_8h.html#a0896c5dee1850ae808c81ca8a2bf9af9", null ]
+    [ "Legion::Mapping::Utilities::to_string", "mapping__utilities_8h.html#a0896c5dee1850ae808c81ca8a2bf9af9", null ]
 ];

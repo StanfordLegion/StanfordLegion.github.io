@@ -61,13 +61,14 @@ var NAVTREEINDEX =
 "c__bindings_8h.html#abe5c9e63a047a85d5642d15d05c8cc01",
 "class_legion_1_1_div_reduction.html",
 "class_legion_1_1_mapping_1_1_forwarding_mapper.html#ab74646c179fec4e19160e466b0bb4609",
-"class_legion_1_1_piece_iterator.html",
-"class_legion_1_1_runtime.html#a422e9329647f5477dc54a2ae5af0c0a1",
-"class_legion_1_1_runtime.html#aa1c172c1fe694d1b814363c09c3a9fe9",
-"class_legion_1_1_task.html",
-"struct_legion_1_1_mapping_1_1_mapper_1_1_map_acquire_input.html",
-"structlegion__slice__task__input__t.html"
+"class_legion_1_1_point_transform_functor.html",
+"class_legion_1_1_runtime.html#a4714cba71c744df963874d0792b2a761",
+"class_legion_1_1_runtime.html#aa2b6769d9ee8de7892f0b5d5c3cc4ab3",
+"class_legion_1_1_unserializable.html",
+"struct_legion_1_1_mapping_1_1_mapper_1_1_map_copy_input.html",
+"test__mapper_8h_source.html"
 ];
 
-var SYNCONMSG = 'click to disable panel synchronisation';
-var SYNCOFFMSG = 'click to enable panel synchronisation';
+var SYNCONMSG = 'click to disable panel synchronization';
+var SYNCOFFMSG = 'click to enable panel synchronization';
+var LISTOFALLMEMBERS = 'List of all members';

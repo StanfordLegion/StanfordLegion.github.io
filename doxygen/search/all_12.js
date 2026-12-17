@@ -2,7 +2,7 @@ var searchData=
 [
   ['tag_0',['tag',['../struct_legion_1_1_region_requirement.html#a99daa01e4bb69154391412b5951ac11c',1,'Legion::RegionRequirement']]],
   ['targets_1',['Select Steal Targets',['../struct_legion_1_1_mapping_1_1_mapper_1_1_select_stealing_input.html#autotoc_md87',1,'']]],
-  ['task_2',['task',['../struct_legion_1_1_mapping_1_1_mapper_1_1_map_task_input.html#autotoc_md13',1,'Map Task'],['../struct_legion_1_1_mapping_1_1_mapper_1_1_post_map_input.html#autotoc_md19',1,'Postmap Task'],['../struct_legion_1_1_mapping_1_1_mapper_1_1_replicate_task_input.html#autotoc_md15',1,'Replicate Task'],['../class_legion_1_1_task.html',1,'Legion::Task'],['../class_legion_1_1_mapping_1_1_shim_mapper_1_1_task.html',1,'Legion::Mapping::ShimMapper::Task']]],
+  ['task_2',['Task',['../struct_legion_1_1_mapping_1_1_mapper_1_1_map_task_input.html#autotoc_md13',1,'Map Task'],['../struct_legion_1_1_mapping_1_1_mapper_1_1_post_map_input.html#autotoc_md19',1,'Postmap Task'],['../struct_legion_1_1_mapping_1_1_mapper_1_1_replicate_task_input.html#autotoc_md15',1,'Replicate Task'],['../class_legion_1_1_mapping_1_1_shim_mapper_1_1_task.html',1,'Legion::Mapping::ShimMapper::Task'],['../class_legion_1_1_task.html',1,'Legion::Task']]],
   ['task_20options_3',['Select Task Options',['../struct_legion_1_1_mapping_1_1_mapper_1_1_task_options.html#autotoc_md7',1,'']]],
   ['task_20result_4',['Handle Task Result',['../struct_legion_1_1_mapping_1_1_mapper_1_1_mapper_task_result.html#autotoc_md93',1,'']]],
   ['task_20should_20really_20be_20called_20map_5findex_5ftask_5',['Premap Task (should really be called map_index_task)',['../struct_legion_1_1_mapping_1_1_mapper_1_1_premap_task_input.html#autotoc_md9',1,'']]],
